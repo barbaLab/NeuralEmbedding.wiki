@@ -3,10 +3,10 @@ Welcome to the NeuralEmbedding wiki!
 **NeuralEmbedding** is a MATLAB library designed to provide a set of tools for analyzing neural dynamics. This library includes various dimensionality reduction techniques tailored for spiking neural data, along with useful metrics to evaluate the quality of the generated embeddings as well as plotting methods to visualize data.
 
 The toolbox is mainly divided in four modules (each with a dedicated wiki page):
-* Data loading and preprocessing: Import data in the toolbox and perform standard preprocessing methods
-* Dimensionality Reduction Techniques: Apply various algorithms to reduce the dimensionality of spiking neural data, uncovering underlying neural dynamics.
-* Metrics evaluation: Utilize built-in metrics to assess the effectiveness and quality of the generated embeddings.
-* Visualization and plotting: 
+* [Data loading and preprocessing](https://github.com/barbaLab/NeuralEmbedding/wiki/Import-data-&-preprocessing): Import data in the toolbox and perform standard preprocessing methods
+* [Dimensionality Reduction Techniques](https://github.com/barbaLab/NeuralEmbedding/wiki/Dimensionality-reduction): Apply various algorithms to reduce the dimensionality of spiking neural data, uncovering underlying neural dynamics.
+* [Metrics evaluation](https://github.com/barbaLab/NeuralEmbedding/wiki/Metrics): Utilize built-in metrics to assess the effectiveness and quality of the generated embeddings.
+* [Visualization and plotting](https://github.com/barbaLab/NeuralEmbedding/wiki/Visualization): 
 The library is designed to be flexible, allowing for easy integration with existing workflows and extending with new methods.
 
 ## Installation
