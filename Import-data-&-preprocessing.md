@@ -64,5 +64,8 @@ NE = NeuralEmbedding(D,...
 ```
 
 # Preprocessing
-
-# Contributing
+The preprocessing step is crucial to to obtain meaningful and comparable results. Preprocessing is performed automatically after object initialization and goes through the following steps:
+- Pruning of inactive neurons, _removeInactiveNeurons()_: It's objective is to remove those units that do not show acceptable level of activity during most trials. The acceptable firing rate threshold and the percentage of trials considered "most trials" are definable in the object's parameters. 
+- Binning of neural data, _binData()_: this step performs a binning procedure on neural sparse data. The bin width (in ms) can be set in the objects's properties.   
+- Smoothing of binned data, _smoothData()_: this step performs a gaussian kernel smoothing of the binned data, obtaining a continuous instantaneous firing rate (ifr). Smoothing kernel width can be set in the objects's properties.
+- Z-scoring of binned data, _zscoreData()_: the smoothed data at this point is z-scored to homogenize the high range of units' firing. Z-scoring can be deactivated by setting the zscore property to false.
